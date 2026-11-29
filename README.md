@@ -84,3 +84,4 @@
 | ----------------------------------------------------------------------------------------------- | ------------------------------------------------------------------------ |
 | [roadmap.sh](https://roadmap.sh/?utm_source=chatgpt.com)                                        | Interactive learning roadmaps for backend, frontend, DevOps, AI and more |
 | [Open Textbook Movement](https://www.cse.iitd.ac.in/~srsarangi/otm.html?utm_source=chatgpt.com) | Free academic textbooks and university learning materials                |
+| [AI Engineering From Scratch](https://aiengineeringfromscratch.com/)                            | AI Engineering From Scratch                                              |
